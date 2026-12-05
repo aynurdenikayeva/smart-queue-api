@@ -1,4 +1,7 @@
 package com.smartqueue.api.enums;
 
-public class QueueStatus {
+public enum QueueStatus {
+    WAITING,
+    SERVING,
+    COMPLETED
 }
