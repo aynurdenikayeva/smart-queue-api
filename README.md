@@ -16,7 +16,6 @@ Layihənin əsas məqsədi sadə, işlək və səliqəli backend API hazırlamaq
 - **Spring Boot 4.2.0** — Backend framework
 - **Spring Web MVC** — REST API yaratmaq üçün
 - **Spring Data JPA** — Verilənlər bazası əməliyyatları
-- **Hibernate** — ORM texnologiyası
 - **PostgreSQL** — Relasional verilənlər bazası
 - **Maven** — Asılılıqların idarə edilməsi və layihənin qurulması
 - **Jakarta Validation** — Məlumatların yoxlanılması
