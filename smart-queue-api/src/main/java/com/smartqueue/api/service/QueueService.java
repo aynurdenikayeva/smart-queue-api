@@ -29,7 +29,13 @@ public class QueueService {
         QueueCustomer savedCustomer =
                 queueRepository.save(customer);
 
-        return convertToResponse(savedCustomer, 0);
+        long customersBefore = queueRepository.countCustomersBefore(
+                QueueStatus.WAITING,
+                savedCustomer.getCreatedAt(),
+                savedCustomer.getId()
+        );
+
+        return convertToResponse(savedCustomer, (int) customersBefore + 1);
     }
     @Transactional(readOnly = true)
     public List<QueueResponse> getAllWaitingCustomers() {
