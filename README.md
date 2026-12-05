@@ -235,7 +235,9 @@ API zamanı yarana biləcək əsas xətalar uyğun HTTP status kodları ilə ida
 
 ## Müəllif
 
-**NV ProjectLab — Backend Interview Task**
+**Hazırlayan:** Aynur Denikayeva
+
+**Tapşırığı təqdim edən:** NV ProjectLab
 
 **Layihə:** Smart Queue API  
 **Backend:** Java / Spring Boot  
